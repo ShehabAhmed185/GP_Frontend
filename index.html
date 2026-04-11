@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AgriAI Dashboard</title>
+    <title>GreenAI Dashboard</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="dashboard-container">
         <aside class="sidebar">
-            <div class="logo">🌿 Agri<span>AI</span></div>
+            <div class="logo">🌿 Green<span>AI</span></div>
             <nav>
                 <button class="nav-btn active" onclick="showSection('disease')">Disease Detection</button>
                 <button class="nav-btn" onclick="showSection('soil')">Soil Recommendation</button>
@@ -52,10 +52,11 @@
                             <label>Soil Color</label>
                             <select name="Soil_color">
                                 <option value="Black">Black</option>
-                                <option value="Black">Reddish Brown</option>
-                                <option value="Black">Dark Brown</option>
+                                <option value="Reddish Brown">Reddish Brown</option>
+                                <option value="Dark Brown">Dark Brown</option>
                                 <option value="Red">Red</option>
-                                <option value="Alluvial">Brown</option>
+                                <option value="Medium Brown">Medium Brown</option>
+                                <option value="Light Brown">Light Brown</option>
                             </select>
                         </div>
                         <button type="submit" class="submit-btn">Run Analysis</button>
@@ -82,11 +83,12 @@
                         <div class="input-group">
                             <label>Soil Color</label>
                             <select name="Soil_color">
-                                <option value="Black">Black</option>
-                                <option value="Black">Reddish Brown</option>
-                                <option value="Black">Dark Brown</option>
-                                <option value="Red">Red</option>
-                                <option value="Alluvial">Brown</option>
+                              <option value="Black">Black</option>
+                              <option value="Reddish Brown">Reddish Brown</option>
+                              <option value="Dark Brown">Dark Brown</option>
+                              <option value="Red">Red</option>
+                              <option value="Medium Brown">Medium Brown</option>
+                              <option value="Light Brown">Light Brown</option>
                             </select>
                         </div>
                         <button type="submit" class="submit-btn">Get Recommendation</button>
